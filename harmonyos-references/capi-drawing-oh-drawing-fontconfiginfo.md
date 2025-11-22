@@ -1,0 +1,34 @@
+---
+title: OH_Drawing_FontConfigInfo-结构体-C API-ArkGraphics 2D（方舟2D图形服务）-图形 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-oh-drawing-fontconfiginfo
+generated: '2025-10-18 15:10:34'
+---
+
+## 概述
+
+支持设备PhonePC/2in1TabletTVWearable
+
+系统字体配置信息结构体。
+
+**起始版本：** 12
+
+**相关模块：** [Drawing](capi-drawing.md)
+
+**所在头文件：** [drawing_text_typography.h](capi-drawing-text-typography-h.md)
+
+## 汇总
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### 成员变量
+
+支持设备PhonePC/2in1TabletTVWearable
+
+| 名称 | 描述 |
+| --- | --- |
+| size_t fontDirSize | 系统字体文件路径数量。 |
+| size_t fontGenericInfoSize | 通用字体集列表数量。 |
+| size_t fallbackGroupSize | 备用字体集列表数量。 |
+| char\*\* fontDirSet | 系统字体文件路径列表。 |
+| [OH_Drawing_FontGenericInfo](capi-drawing-oh-drawing-fontgenericinfo.md)\* fontGenericInfoSet | 通用字体集列表。 |
+| [OH_Drawing_FontFallbackGroup](capi-drawing-oh-drawing-fontfallbackgroup.md)\* fallbackGroupSet | 备用字体集列表。 |

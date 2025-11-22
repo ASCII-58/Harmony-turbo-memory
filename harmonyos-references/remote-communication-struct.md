@@ -1,0 +1,58 @@
+---
+title: 结构体-头文件和结构体-C API-Remote Communication Kit（远场通信服务）-网络-系统 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-struct
+generated: '2025-10-18 11:45:16'
+---
+
+- **[Rcp_Buffer](_rcp___buffer.md)**
+- **[Rcp_CertificateAuthority](_rcp___certificate_authority.md)**
+- **[Rcp_ClientCertificate](_rcp___client_certificate.md)**
+- **[Rcp_Configuration](_rcp___configuration.md)**
+- **[Rcp_ConnectionConfiguration](_rcp___connection_configuration.md)**
+- **[Rcp_ContentOrPathOrCallback](_rcp___content_or_path_or_callback.md)**
+- **[Rcp_CookieAttributeEntry](_rcp___cookie_attribute_entry.md)**
+- **[Rcp_Credential](_rcp___credential.md)**
+- **[Rcp_DebugInfo](_rcp___debug_info.md)**
+- **[Rcp_DnsConfiguration](_rcp___dns_configuration.md)**
+- **[Rcp_DnsOverHttps](_rcp___dns_over_https.md)**
+- **[Rcp_DnsRule](_rcp___dns_rule.md)**
+- **[Rcp_DnsServers](_rcp___dns_servers.md)**
+- **[Rcp_EventsHandler](_rcp___events_handler.md)**
+- **[Rcp_Exclusions](_rcp___exclusions.md)**
+- **[Rcp_FormFieldFileValue](_rcp___form_field_file_value.md)**
+- **[Rcp_FormFieldValue](_rcp___form_field_value.md)**
+- **[Rcp_HeaderEntry](_rcp___header_entry.md)**
+- **[Rcp_HeaderValue](_rcp___header_value.md)**
+- **[Rcp_InfoToCollect](_rcp___info_to_collect.md)**
+- **[Rcp_Interceptor](_rcp___interceptor.md)**
+- **[Rcp_InterceptorArray](_rcp___interceptor_array.md)**
+- **[Rcp_IpAddress](_rcp___ip_address.md)**
+- **[Rcp_IpAndPort](_rcp___ip_and_port.md)**
+- **[Rcp_MultipartFormFieldValue](_rcp___multipart_form_field_value.md)**
+- **[Rcp_OnDataReceiveCallback](_rcp___on_data_receive_callback.md)**
+- **[Rcp_OnHeaderReceiveCallback](_rcp___on_header_receive_callback.md)**
+- **[Rcp_OnProgressCallback](_rcp___on_progress_callback.md)**
+- **[Rcp_OnVoidCallback](_rcp___on_void_callback.md)**
+- **[Rcp_ProxyConfiguration](_rcp___proxy_configuration.md)**
+- **[Rcp_Request](_rcp___request.md)**
+- **[Rcp_RequestContent](_rcp___request_content.md)**
+- **[Rcp_RequestCookieEntry](_rcp___request_cookie_entry.md)**
+- **[Rcp_Response](_rcp___response.md)**
+- **[Rcp_ResponseCallbackObject](_rcp___response_callback_object.md)**
+- **[Rcp_ResponseCookies](_rcp___response_cookies.md)**
+- **[Rcp_SecurityConfiguration](_rcp___security_configuration.md)**
+- **[Rcp_ServerAuthentication](_rcp___server_authentication.md)**
+- **[Rcp_SessionConfiguration](_rcp___session_configuration.md)**
+- **[Rcp_SessionListener](_rcp___session_listener.md)**
+- **[Rcp_StaticDnsRule](_rcp___static_dns_rule.md)**
+- **[Rcp_StaticDnsRuleItem](_rcp___static_dns_rule_item.md)**
+- **[Rcp_SyncInterceptor](_rcp___sync_interceptor.md)**
+- **[Rcp_SyncInterceptorArray](_rcp___sync_interceptor_array.md)**
+- **[Rcp_TimeInfo](_rcp___time_info.md)**
+- **[Rcp_Timeout](_rcp___timeout.md)**
+- **[Rcp_TracingConfiguration](_rcp___tracing_configuration.md)**
+- **[Rcp_TransferConfiguration](_rcp___transfer_configuration.md)**
+- **[Rcp_TransferRange](_rcp___transfer_range.md)**
+- **[Rcp_Urls](_rcp___urls.md)**
+- **[Rcp_WebProxy](_rcp___web_proxy.md)**
+- **[Rcp_OnBinaryReceiveCallback](_rcp___on_binary_receive_callback.md)**

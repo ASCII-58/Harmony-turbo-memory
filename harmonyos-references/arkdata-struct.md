@@ -1,0 +1,52 @@
+---
+title: 结构体-C API-ArkData（方舟数据管理）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkdata-struct
+generated: '2025-10-18 02:31:03'
+---
+
+- **[OH_Cursor](capi-rdb-oh-cursor.md)**
+- **[OH_Predicates](capi-rdb-oh-predicates.md)**
+- **[OH_VObject](capi-rdb-oh-vobject.md)**
+- **[OH_VBucket](capi-rdb-oh-vbucket.md)**
+- **[OH_Rdb_Config](capi-rdb-oh-rdb-config.md)**
+- **[OH_Rdb_Store](capi-rdb-oh-rdb-store.md)**
+- **[Rdb_DistributedConfig](capi-rdb-rdb-distributedconfig.md)**
+- **[Rdb_KeyInfo](capi-rdb-rdb-keyinfo.md)**
+- **[Rdb_KeyData](capi-rdb-rdb-keydata.md)**
+- **[Rdb_ChangeInfo](capi-rdb-rdb-changeinfo.md)**
+- **[Rdb_SubscribeCallback](capi-rdb-rdb-subscribecallback.md)**
+- **[Rdb_DataObserver](capi-rdb-rdb-dataobserver.md)**
+- **[Rdb_Statistic](capi-rdb-rdb-statistic.md)**
+- **[Rdb_TableDetails](capi-rdb-rdb-tabledetails.md)**
+- **[Rdb_ProgressDetails](capi-rdb-rdb-progressdetails.md)**
+- **[Rdb_ProgressObserver](capi-rdb-rdb-progressobserver.md)**
+- **[OH_Preferences](capi-preferences-oh-preferences.md)**
+- **[OH_PreferencesOption](capi-preferences-oh-preferencesoption.md)**
+- **[OH_PreferencesPair](capi-preferences-oh-preferencespair.md)**
+- **[OH_PreferencesValue](capi-preferences-oh-preferencesvalue.md)**
+- **[Data_Asset](capi-rdb-data-asset.md)**
+- **[OH_Data_Value](capi-rdb-oh-data-value.md)**
+- **[OH_Data_Values](capi-rdb-oh-data-values.md)**
+- **[OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md)**
+- **[OH_Rdb_CryptoParam](capi-rdb-oh-rdb-cryptoparam.md)**
+- **[OH_RDB_TransOptions](capi-rdb-oh-rdb-transoptions.md)**
+- **[OH_Rdb_Transaction](capi-rdb-oh-rdb-transaction.md)**
+- **[OH_Rdb_ConfigV2](capi-rdb-oh-rdb-configv2.md)**
+- **[OH_UdmfData](capi-udmf-oh-udmfdata.md)**
+- **[OH_UdmfRecord](capi-udmf-oh-udmfrecord.md)**
+- **[OH_UdmfRecordProvider](capi-udmf-oh-udmfrecordprovider.md)**
+- **[OH_UdmfProperty](capi-udmf-oh-udmfproperty.md)**
+- **[OH_Udmf_ProgressInfo](capi-udmf-oh-udmf-progressinfo.md)**
+- **[OH_UdmfGetDataParams](capi-udmf-oh-udmfgetdataparams.md)**
+- **[OH_UdmfOptions](capi-udmf-oh-udmfoptions.md)**
+- **[OH_UdmfDataLoadParams](capi-udmf-oh-udmfdataloadparams.md)**
+- **[OH_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)**
+- **[OH_UdsPlainText](capi-udmf-oh-udsplaintext.md)**
+- **[OH_UdsHyperlink](capi-udmf-oh-udshyperlink.md)**
+- **[OH_UdsHtml](capi-udmf-oh-udshtml.md)**
+- **[OH_UdsAppItem](capi-udmf-oh-udsappitem.md)**
+- **[OH_UdsFileUri](capi-udmf-oh-udsfileuri.md)**
+- **[OH_UdsPixelMap](capi-udmf-oh-udspixelmap.md)**
+- **[OH_UdsArrayBuffer](capi-udmf-oh-udsarraybuffer.md)**
+- **[OH_UdsContentForm](capi-udmf-oh-udscontentform.md)**
+- **[OH_Utd](capi-udmf-oh-utd.md)**

@@ -1,0 +1,33 @@
+---
+title: 所有HarmonyOS版本-版本说明 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-503-beta1?istab=1&m=1
+generated: '2025-10-18 00:03:53'
+---
+
+HarmonyOS已面向开发者发布的所有版本清单如下：
+
+| HarmonyOS  开发者版本  （即API版本） | DevEco Studio  版本 | Release时间 | 版本使用建议 | |
+| --- | --- | --- | --- | --- |
+| 新开发应用 | 已开发应用 |
+| [6.0.0(20)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-600) | DevEco Studio 6.0.0 Release | 2025/09/25 | 推荐使用。 | 推荐升级。 |
+| [5.1.1(19)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/511) | DevEco Studio 5.1.1 Release | 2025/06/30 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.1.0(18)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-510) | DevEco Studio 5.1.0 Release | 2025/06/11 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.5(17)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-505-release) | DevEco Studio 5.0.5 Release | 2025/05/14 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.4(16)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-504) | DevEco Studio 5.0.4 Release | 2025/03/29 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.3(15)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-503) | DevEco Studio 5.0.3 Release | 2025/03/15 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.2(14)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-502-release) | DevEco Studio 5.0.2 Release | 2025/01/27 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.1(13)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-501) | DevEco Studio 5.0.1 Release | 2024/11/30 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [5.0.0(12)](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-500) | DevEco Studio 5.0.0 Release | 2024/10/22 | NA | 如需升级，建议直接升级至6.0.0(20)。 |
+| [HarmonyOS 3.1/4.0](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases-V2/harmonyos_release_3_1_202305-0000001582097989-V2)  （API 9） | DevEco Studio 3.1 Release | 2023/05/15 | NA | NA |
+
+## 发布类型说明
+
+HarmonyOS开发者套件版本的发布类型定义如下：
+
+**表1** 发布类型说明
+
+| 类型 | 版本类型说明 | 版本作用 |
+| --- | --- | --- |
+| Canary | 早期体验版本，特性功能待稳定。 | 您可以反馈使用过程中遇到的问题，我们将全力解决。 |
+| Beta | 公开发布的Beta版本，特性功能待稳定。 | 您可以反馈您的使用体验，使产品做得更好。 |
+| Release | 正式发布版本，承诺质量，特性功能稳定。 | 您可以基于新功能完成最后的工作，发布应用。 |

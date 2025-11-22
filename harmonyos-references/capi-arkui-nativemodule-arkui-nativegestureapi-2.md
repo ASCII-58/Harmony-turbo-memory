@@ -1,0 +1,75 @@
+---
+title: ArkUI_NativeGestureAPI_2-结构体-C API-ArkUI（方舟UI框架）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativegestureapi-2
+generated: '2025-10-18 09:33:31'
+---
+
+## 概述
+
+支持设备PhonePC/2in1TabletTVWearable
+
+定义手势模块接口集合。
+
+**起始版本：** 18
+
+**相关模块：** [ArkUI_NativeModule](capi-arkui-nativemodule.md)
+
+**所在头文件：** [native_gesture.h](capi-native-gesture-h.md)
+
+## 汇总
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### 成员变量
+
+支持设备PhonePC/2in1TabletTVWearable
+
+| 名称 | 描述 |
+| --- | --- |
+| [ArkUI_NativeGestureAPI_1](capi-arkui-nativemodule-arkui-nativegestureapi-1.md)\* gestureApi1 | 指向ArkUI_NativeGestureAPI_1结构体的指针。 |
+
+### 成员函数
+
+支持设备PhonePC/2in1TabletTVWearable
+
+| 名称 | 描述 |
+| --- | --- |
+| [int32_t (\*setGestureInterrupterToNode)(ArkUI_NodeHandle node, void\* userData,ArkUI_GestureInterruptResult (\*interrupter)(ArkUI_GestureInterruptInfo\* info))](capi-arkui-nativemodule-arkui-nativegestureapi-2.md#setgestureinterruptertonode) | 设置手势中断事件的回调函数。 |
+
+## 成员函数说明
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### setGestureInterrupterToNode()
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```scss
+1. int32_t (*setGestureInterrupterToNode)(ArkUI_NodeHandle node, void* userData,ArkUI_GestureInterruptResult (*interrupter)(ArkUI_GestureInterruptInfo* info))
+```
+
+**描述：**
+
+设置手势中断事件的回调函数。
+
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| [ArkUI_NodeHandle](capi-arkui-nativemodule-arkui-node8h.md) node | 需要被设置手势打断回调的ArkUI节点。 |
+| void\* userData | 用户自定义数据。 |
+| interrupter | 打断回调，info返回手势打断数据。interrupter 返回 GESTURE_INTERRUPT_RESULT_CONTINUE，手势正常进行； 返回 GESTURE_INTERRUPT_RESULT_REJECT 手势打断。 |
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| int32_t | 0 - 成功。  401 - 参数错误。 |

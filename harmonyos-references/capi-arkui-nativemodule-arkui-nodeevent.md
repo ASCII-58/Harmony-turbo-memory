@@ -1,0 +1,17 @@
+---
+title: ArkUI_NodeEvent-结构体-C API-ArkUI（方舟UI框架）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nodeevent
+generated: '2025-10-18 09:18:48'
+---
+
+## 概述
+
+支持设备PhonePC/2in1TabletTVWearable
+
+定义组件事件的通用结构类型。
+
+**起始版本：** 12
+
+**相关模块：** [ArkUI_NativeModule](capi-arkui-nativemodule.md)
+
+**所在头文件：** [native_node.h](capi-native-node-h.md)

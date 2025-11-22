@@ -1,0 +1,67 @@
+---
+title: 结构体-C API-Image Kit（图片处理服务）-媒体 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/image-struct
+generated: '2025-10-18 13:15:21'
+---
+
+- **[OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md)**
+- **[OH_ImageSource_Info](capi-image-nativemodule-imagesource-info.md)**
+- **[OH_DecodingOptionsForPicture](pi-image-nativemodule-oh-decodingoptionsforpicture.md)**
+- **[OH_DecodingOptions](capi-image-nativemodule-oh-decodingoptions.md)**
+- **[OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md)**
+- **[OH_NativeBuffer](ge-nativemodule-image-nativemodule-oh-nativebuffer.md)**
+- **[OH_Pixelmap_HdrStaticMetadata](i-image-nativemodule-oh-pixelmap-hdrstaticmetadata.md)**
+- **[OH_NativeColorSpaceManager](capi-image-nativemodule-oh-nativecolorspacemanager.md)**
+- **[OH_Pixelmap_HdrDynamicMetadata](-image-nativemodule-oh-pixelmap-hdrdynamicmetadata.md)**
+- **[OH_Pixelmap_HdrGainmapMetadata](-image-nativemodule-oh-pixelmap-hdrgainmapmetadata.md)**
+- **[OH_Pixelmap_HdrMetadataValue](pi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)**
+- **[OH_Pixelmap_InitializationOptions](age-nativemodule-oh-pixelmap-initializationoptions.md)**
+- **[OH_Pixelmap_ImageInfo](capi-image-nativemodule-oh-pixelmap-imageinfo.md)**
+- **[Image_Size](capi-image-nativemodule-image-size.md)**
+- **[Image_Region](capi-image-nativemodule-image-region.md)**
+- **[OH_PictureMetadata](capi-image-nativemodule-oh-picturemetadata.md)**
+- **[Image_String](capi-image-nativemodule-image-string.md)**
+- **[OH_ImageNative](capi-image-nativemodule-oh-imagenative.md)**
+- **[OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md)**
+- **[OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md)**
+- **[OH_PackingOptionsForSequence](pi-image-nativemodule-oh-packingoptionsforsequence.md)**
+- **[OH_ImageReceiverNative](capi-image-nativemodule-oh-imagereceivernative.md)**
+- **[OH_ImageReceiverOptions](capi-image-nativemodule-oh-imagereceiveroptions.md)**
+- **[OH_PictureNative](capi-image-nativemodule-oh-picturenative.md)**
+- **[OH_AuxiliaryPictureNative](capi-image-nativemodule-oh-auxiliarypicturenative.md)**
+- **[OH_AuxiliaryPictureInfo](capi-image-nativemodule-oh-auxiliarypictureinfo.md)**
+- **[OhosImageRect](capi-image-ohosimagerect.md)**
+- **[ImageNative_](capi-image-imagenative-.md)**
+- **[OhosImageComponent](capi-image-ohosimagecomponent.md)**
+- **[OhosImageSize](capi-image-ohosimagesize.md)**
+- **[ImagePacker_Opts_](capi-image-imagepacker-opts-.md)**
+- **[ImagePacker_Native_](capi-image-imagepacker-native-.md)**
+- **[OhosPixelMapInfos](capi-image-ohospixelmapinfos.md)**
+- **[NativePixelMap_](capi-image-nativepixelmap-.md)**
+- **[OhosPixelMapCreateOps](capi-image-ohospixelmapcreateops.md)**
+- **[OhosPixelMapInfo](capi-image-ohospixelmapinfo.md)**
+- **[OhosImageReceiverInfo](capi-image-ohosimagereceiverinfo.md)**
+- **[ImageReceiverNative_](capi-image-imagereceivernative-.md)**
+- **[OhosImageRegion](capi-image-ohosimageregion.md)**
+- **[ImageSourceNative_](capi-image-imagesourcenative-.md)**
+- **[OhosImageSourceOps](capi-image-ohosimagesourceops.md)**
+- **[OhosImageDecodingOps](capi-image-ohosimagedecodingops.md)**
+- **[OhosImageSourceInfo](capi-image-ohosimagesourceinfo.md)**
+- **[OhosImageSource](capi-image-ohosimagesource.md)**
+- **[OhosImageSourceDelayTimeList](capi-image-ohosimagesourcedelaytimelist.md)**
+- **[OhosImageSourceSupportedFormat](capi-image-ohosimagesourcesupportedformat.md)**
+- **[OhosImageSourceSupportedFormatList](capi-image-ohosimagesourcesupportedformatlist.md)**
+- **[OhosImageSourceProperty](capi-image-ohosimagesourceproperty.md)**
+- **[OhosImageSourceUpdateData](capi-image-ohosimagesourceupdatedata.md)**
+- **[OH_ImageEffect](capi-imageeffect-oh-imageeffect.md)**
+- **[ImageEffect_DataValue](capi-imageeffect-imageeffect-datavalue.md)**
+- **[OH_EffectFilter](capi-imageeffect-oh-effectfilter.md)**
+- **[OH_EffectFilterInfo](capi-imageeffect-oh-effectfilterinfo.md)**
+- **[OH_EffectBufferInfo](capi-imageeffect-oh-effectbufferinfo.md)**
+- **[ImageEffect_Any](capi-imageeffect-imageeffect-any.md)**
+- **[ImageEffect_FilterNames](capi-imageeffect-imageeffect-filternames.md)**
+- **[ImageEffect_FilterDelegate](capi-imageeffect-imageeffect-filterdelegate.md)**
+- **[ImageEffect_Region](capi-imageeffect-imageeffect-region.md)**
+- **[ImageEffect_Size](capi-imageeffect-imageeffect-size.md)**
+- **[ImageProcessing_ColorSpaceInfo](api-imageprocessing-imageprocessing-colorspaceinfo.md)**
+- **[OH_ImageProcessing](capi-imageprocessing-oh-imageprocessing.md)**

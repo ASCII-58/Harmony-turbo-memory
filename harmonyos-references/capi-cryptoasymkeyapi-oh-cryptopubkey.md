@@ -1,0 +1,17 @@
+---
+title: OH_CryptoPubKey-结构体-C API-Crypto Architecture Kit（加解密算法框架服务）-安全-系统 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptoasymkeyapi-oh-cryptopubkey
+generated: '2025-10-18 11:06:13'
+---
+
+## 概述
+
+支持设备PhonePC/2in1TabletTVWearable
+
+定义公钥结构体。
+
+**起始版本：** 12
+
+**相关模块：** [CryptoAsymKeyApi](capi-cryptoasymkeyapi.md)
+
+**所在头文件：** [crypto_asym_key.h](capi-crypto-asym-key-h.md)

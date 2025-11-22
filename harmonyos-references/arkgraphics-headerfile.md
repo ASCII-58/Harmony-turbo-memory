@@ -1,0 +1,59 @@
+---
+title: 头文件-C API-ArkGraphics 2D（方舟2D图形服务）-图形 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkgraphics-headerfile
+generated: '2025-10-18 14:29:03'
+---
+
+- **[buffer_common.h](capi-buffer-common-h.md)**
+- **[native_buffer.h](capi-native-buffer-h.md)**
+- **[native_color_space_manager.h](capi-native-color-space-manager-h.md)**
+- **[native_display_soloist.h](capi-native-display-soloist-h.md)**
+- **[drawing_bitmap.h](capi-drawing-bitmap-h.md)**
+- **[drawing_brush.h](capi-drawing-brush-h.md)**
+- **[drawing_canvas.h](capi-drawing-canvas-h.md)**
+- **[drawing_color.h](capi-drawing-color-h.md)**
+- **[drawing_color_filter.h](capi-drawing-color-filter-h.md)**
+- **[drawing_color_space.h](capi-drawing-color-space-h.md)**
+- **[drawing_error_code.h](capi-drawing-error-code-h.md)**
+- **[drawing_filter.h](capi-drawing-filter-h.md)**
+- **[drawing_font.h](capi-drawing-font-h.md)**
+- **[drawing_font_collection.h](capi-drawing-font-collection-h.md)**
+- **[drawing_font_mgr.h](capi-drawing-font-mgr-h.md)**
+- **[drawing_gpu_context.h](capi-drawing-gpu-context-h.md)**
+- **[drawing_image.h](capi-drawing-image-h.md)**
+- **[drawing_image_filter.h](capi-drawing-image-filter-h.md)**
+- **[drawing_mask_filter.h](capi-drawing-mask-filter-h.md)**
+- **[drawing_matrix.h](capi-drawing-matrix-h.md)**
+- **[drawing_memory_stream.h](capi-drawing-memory-stream-h.md)**
+- **[drawing_path.h](capi-drawing-path-h.md)**
+- **[drawing_path_effect.h](capi-drawing-path-effect-h.md)**
+- **[drawing_pen.h](capi-drawing-pen-h.md)**
+- **[drawing_pixel_map.h](capi-drawing-pixel-map-h.md)**
+- **[drawing_point.h](capi-drawing-point-h.md)**
+- **[drawing_record_cmd.h](capi-drawing-record-cmd-h.md)**
+- **[drawing_rect.h](capi-drawing-rect-h.md)**
+- **[drawing_region.h](capi-drawing-region-h.md)**
+- **[drawing_register_font.h](capi-drawing-register-font-h.md)**
+- **[drawing_round_rect.h](capi-drawing-round-rect-h.md)**
+- **[drawing_sampling_options.h](capi-drawing-sampling-options-h.md)**
+- **[drawing_shader_effect.h](capi-drawing-shader-effect-h.md)**
+- **[drawing_shadow_layer.h](capi-drawing-shadow-layer-h.md)**
+- **[drawing_surface.h](capi-drawing-surface-h.md)**
+- **[drawing_text_blob.h](capi-drawing-text-blob-h.md)**
+- **[drawing_text_declaration.h](capi-drawing-text-declaration-h.md)**
+- **[drawing_text_font_descriptor.h](capi-drawing-text-font-descriptor-h.md)**
+- **[drawing_text_global.h](capi-drawing-text-global-h.md)**
+- **[drawing_text_line.h](capi-drawing-text-line-h.md)**
+- **[drawing_text_lineTypography.h](capi-drawing-text-linetypography-h.md)**
+- **[drawing_text_run.h](capi-drawing-text-run-h.md)**
+- **[drawing_text_typography.h](capi-drawing-text-typography-h.md)**
+- **[drawing_typeface.h](capi-drawing-typeface-h.md)**
+- **[drawing_types.h](capi-drawing-types-h.md)**
+- **[effect_filter.h](capi-effect-filter-h.md)**
+- **[effect_types.h](capi-effect-types-h.md)**
+- **[native_image.h](capi-native-image-h.md)**
+- **[native_vsync.h](capi-native-vsync-h.md)**
+- **[buffer_handle.h](capi-buffer-handle-h.md)**
+- **[external_window.h](capi-external-window-h.md)**
+- **[graphic_error_code.h](capi-graphic-error-code-h.md)**
+- **[native_fence.h](capi-native-fence-h.md)**

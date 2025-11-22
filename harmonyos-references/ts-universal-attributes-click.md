@@ -1,0 +1,79 @@
+---
+title: 点击控制-已停止维护的组件与接口-ArkTS组件-ArkUI（方舟UI框架）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-click
+generated: '2025-10-18 07:22:00'
+---
+
+设置组件是否可以响应点击事件、触摸事件等手指交互事件。
+
+说明
+
+从API version 9开始，该模块不再维护，建议使用[hitTestBehavior](ts-universal-attributes-hit-test-behavior.md)替代。
+
+从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+
+## touchable(deprecated)
+
+支持设备PhonePC/2in1TabletTVWearable
+
+touchable(value: boolean): T
+
+设置当前组件是否可以响应点击事件、触摸事件等手指交互事件。
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | boolean | 否 | 设置当前组件是否可以响应点击事件、触摸事件等手指交互事件。  默认值：true，可以响应交互事件。设置为false时，不可以响应交互事件。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| T | 返回当前组件。 |
+
+## 示例
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```typescript
+1. // xxx.ets
+2. @Entry
+3. @Component
+4. struct TouchAbleExample {
+5. @State text1: string = ''
+6. @State text2: string = ''
+
+8. build() {
+9. Stack() {
+10. Rect()
+11. .fill(Color.Gray).width(150).height(150)
+12. .onClick(() => {
+13. console.info(this.text1 = 'Rect Clicked')
+14. })
+15. .overlay(this.text1, { align: Alignment.Bottom, offset: { x: 0, y: 20 } })
+16. Ellipse()
+17. .fill(Color.Pink).width(150).height(80)
+18. .touchable(false) // 点击Ellipse区域，不会打印 “Ellipse Clicked”
+19. .onClick(() => {
+20. console.info(this.text2 = 'Ellipse Clicked')
+21. })
+22. .overlay(this.text2, { align: Alignment.Bottom, offset: { x: 0, y: 20 } })
+23. }.margin(100)
+24. }
+25. }
+```
+
+![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20251017163602.19128581855952106038923403509598:50001231000000:2800:ADDCEA0713AAAB50EE0203A85A0008D12E816D1C0A9695E193AB49E4BC7DCCB2.gif)

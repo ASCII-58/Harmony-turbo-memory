@@ -1,0 +1,44 @@
+---
+title: 结构体-C API-Driver Development Kit（驱动开发服务）-硬件-系统 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/driver-development-struct
+generated: '2025-10-18 12:20:24'
+---
+
+- **[DDK_Ashmem](capi-baseddk-ddk-ashmem.md)**
+- **[Hid_EmitItem](capi-hidddk-hid-emititem.md)**
+- **[Hid_Device](capi-hidddk-hid-device.md)**
+- **[Hid_EventTypeArray](capi-hidddk-hid-eventtypearray.md)**
+- **[Hid_KeyCodeArray](capi-hidddk-hid-keycodearray.md)**
+- **[Hid_AbsAxesArray](capi-hidddk-hid-absaxesarray.md)**
+- **[Hid_RelAxesArray](capi-hidddk-hid-relaxesarray.md)**
+- **[Hid_MscEventArray](capi-hidddk-hid-msceventarray.md)**
+- **[Hid_EventProperties](capi-hidddk-hid-eventproperties.md)**
+- **[Hid_RawDevInfo](capi-hidddk-hid-rawdevinfo.md)**
+- **[Hid_DeviceHandle](capi-hidddk-hid-devicehandle.md)**
+- **[ScsiPeripheral_DeviceMemMap](capi-scsiperipheralddk-scsiperipheral-devicememmap.md)**
+- **[ScsiPeripheral_IORequest](capi-scsiperipheralddk-scsiperipheral-iorequest.md)**
+- **[ScsiPeripheral_Request](capi-scsiperipheralddk-scsiperipheral-request.md)**
+- **[ScsiPeripheral_Response](capi-scsiperipheralddk-scsiperipheral-response.md)**
+- **[ScsiPeripheral_TestUnitReadyRequest](iperipheralddk-scsiperipheral-testunitreadyrequest.md)**
+- **[ScsiPeripheral_InquiryRequest](pi-scsiperipheralddk-scsiperipheral-inquiryrequest.md)**
+- **[ScsiPeripheral_InquiryInfo](capi-scsiperipheralddk-scsiperipheral-inquiryinfo.md)**
+- **[ScsiPeripheral_ReadCapacityRequest](siperipheralddk-scsiperipheral-readcapacityrequest.md)**
+- **[ScsiPeripheral_CapacityInfo](capi-scsiperipheralddk-scsiperipheral-capacityinfo.md)**
+- **[ScsiPeripheral_RequestSenseRequest](siperipheralddk-scsiperipheral-requestsenserequest.md)**
+- **[ScsiPeripheral_BasicSenseInfo](pi-scsiperipheralddk-scsiperipheral-basicsenseinfo.md)**
+- **[ScsiPeripheral_VerifyRequest](api-scsiperipheralddk-scsiperipheral-verifyrequest.md)**
+- **[ScsiPeripheral_Device](capi-scsiperipheralddk-scsiperipheral-device.md)**
+- **[UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md)**
+- **[UsbDeviceDescriptor](capi-usbddk-usbdevicedescriptor.md)**
+- **[UsbConfigDescriptor](capi-usbddk-usbconfigdescriptor.md)**
+- **[UsbInterfaceDescriptor](capi-usbddk-usbinterfacedescriptor.md)**
+- **[UsbEndpointDescriptor](capi-usbddk-usbendpointdescriptor.md)**
+- **[UsbDdkEndpointDescriptor](capi-usbddk-usbddkendpointdescriptor.md)**
+- **[UsbDdkInterfaceDescriptor](capi-usbddk-usbddkinterfacedescriptor.md)**
+- **[UsbDdkInterface](capi-usbddk-usbddkinterface.md)**
+- **[UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md)**
+- **[UsbRequestPipe](capi-usbddk-usbrequestpipe.md)**
+- **[UsbDeviceMemMap](capi-usbddk-usbdevicememmap.md)**
+- **[Usb_DeviceArray](capi-usbddk-usb-devicearray.md)**
+- **[UsbSerial_Params](capi-serialddk-usbserial-params.md)**
+- **[UsbSerial_DeviceHandle](capi-serialddk-usbserial-devicehandle.md)**

@@ -1,0 +1,127 @@
+---
+title: drawing_color_space.h-头文件-C API-ArkGraphics 2D（方舟2D图形服务）-图形 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-color-space-h
+generated: '2025-10-18 14:34:27'
+---
+
+## 概述
+
+支持设备PhonePC/2in1TabletTVWearable
+
+文件中定义了与颜色空间相关的功能函数。
+
+**引用文件：** <native_drawing/drawing_color_space.h>
+
+**库：** libnative_drawing.so
+
+**起始版本：** 12
+
+**相关模块：** [Drawing](capi-drawing.md)
+
+## 汇总
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### 函数
+
+支持设备PhonePC/2in1TabletTVWearable
+
+| 名称 | 描述 |
+| --- | --- |
+| [OH_Drawing_ColorSpace\* OH_Drawing_ColorSpaceCreateSrgb(void)](capi-drawing-color-space-h.md#oh_drawing_colorspacecreatesrgb) | 创建一个标准颜色空间。 |
+| [OH_Drawing_ColorSpace\* OH_Drawing_ColorSpaceCreateSrgbLinear(void)](capi-drawing-color-space-h.md#oh_drawing_colorspacecreatesrgblinear) | 创建一个Gamma 1.0空间上的颜色空间。 |
+| [void OH_Drawing_ColorSpaceDestroy(OH_Drawing_ColorSpace\* colorSpace)](capi-drawing-color-space-h.md#oh_drawing_colorspacedestroy) | 销毁颜色空间对象，并回收该对象占用内存。 |
+
+## 函数说明
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### OH_Drawing_ColorSpaceCreateSrgb()
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```scss
+1. OH_Drawing_ColorSpace* OH_Drawing_ColorSpaceCreateSrgb(void)
+```
+
+**描述**
+
+创建一个标准颜色空间。
+
+**系统能力：** SystemCapability.Graphic.Graphic2D.NativeDrawing
+
+**起始版本：** 12
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)\* | 函数返回一个指针，指针指向创建的颜色空间对象[OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)。 |
+
+### OH_Drawing_ColorSpaceCreateSrgbLinear()
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```scss
+1. OH_Drawing_ColorSpace* OH_Drawing_ColorSpaceCreateSrgbLinear(void)
+```
+
+**描述**
+
+创建一个Gamma 1.0空间上的颜色空间。
+
+**系统能力：** SystemCapability.Graphic.Graphic2D.NativeDrawing
+
+**起始版本：** 12
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)\* | 函数返回一个指针，指针指向创建的颜色空间对象[OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)。 |
+
+### OH_Drawing_ColorSpaceDestroy()
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```java
+1. void OH_Drawing_ColorSpaceDestroy(OH_Drawing_ColorSpace* colorSpace)
+```
+
+**描述**
+
+销毁颜色空间对象，并回收该对象占有内存。
+
+**系统能力：** SystemCapability.Graphic.Graphic2D.NativeDrawing
+
+**起始版本：** 12
+
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| [OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)\* colorSpace | 指向颜色空间对象[OH_Drawing_ColorSpace](capi-drawing-oh-drawing-colorspace.md)的指针。 |

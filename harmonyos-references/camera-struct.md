@@ -1,0 +1,43 @@
+---
+title: 结构体-C API-Camera Kit（相机服务）-媒体 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/camera-struct
+generated: '2025-10-18 13:01:50'
+---
+
+- **[Camera_Size](capi-oh-camera-camera-size.md)**
+- **[Camera_Profile](capi-oh-camera-camera-profile.md)**
+- **[Camera_FrameRateRange](capi-oh-camera-camera-frameraterange.md)**
+- **[Camera_VideoProfile](capi-oh-camera-camera-videoprofile.md)**
+- **[Camera_OutputCapability](capi-oh-camera-camera-outputcapability.md)**
+- **[Camera_Device](capi-oh-camera-camera-device.md)**
+- **[Camera_StatusInfo](capi-oh-camera-camera-statusinfo.md)**
+- **[Camera_Point](capi-oh-camera-camera-point.md)**
+- **[Camera_Location](capi-oh-camera-camera-location.md)**
+- **[Camera_PhotoCaptureSetting](capi-oh-camera-camera-photocapturesetting.md)**
+- **[Camera_FrameShutterInfo](capi-oh-camera-camera-frameshutterinfo.md)**
+- **[Camera_CaptureEndInfo](capi-oh-camera-camera-captureendinfo.md)**
+- **[Camera_Rect](capi-oh-camera-camera-rect.md)**
+- **[Camera_MetadataObject](capi-oh-camera-camera-metadataobject.md)**
+- **[Camera_TorchStatusInfo](capi-oh-camera-camera-torchstatusinfo.md)**
+- **[Camera_SmoothZoomInfo](capi-oh-camera-camera-smoothzoominfo.md)**
+- **[Camera_CaptureStartInfo](capi-oh-camera-camera-capturestartinfo.md)**
+- **[Camera_FrameShutterEndInfo](capi-oh-camera-camera-frameshutterendinfo.md)**
+- **[Camera_FoldStatusInfo](capi-oh-camera-camera-foldstatusinfo.md)**
+- **[Camera_AutoDeviceSwitchStatusInfo](capi-oh-camera-camera-autodeviceswitchstatusinfo.md)**
+- **[Camera_ConcurrentInfo](capi-oh-camera-camera-concurrentinfo.md)**
+- **[Camera_ControlCenterStatusInfo](capi-oh-camera-camera-controlcenterstatusinfo.md)**
+- **[Camera_Manager](capi-oh-camera-camera-manager.md)**
+- **[CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md)**
+- **[Camera_Input](capi-oh-camera-camera-input.md)**
+- **[CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)**
+- **[CaptureSession_Callbacks](capi-oh-camera-capturesession-callbacks.md)**
+- **[Camera_CaptureSession](capi-oh-camera-camera-capturesession.md)**
+- **[MetadataOutput_Callbacks](capi-oh-camera-metadataoutput-callbacks.md)**
+- **[Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)**
+- **[OH_PhotoNative](capi-oh-camera-oh-photonative.md)**
+- **[PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md)**
+- **[Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)**
+- **[PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md)**
+- **[Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)**
+- **[VideoOutput_Callbacks](capi-oh-camera-videooutput-callbacks.md)**
+- **[Camera_VideoOutput](capi-oh-camera-camera-videooutput.md)**

@@ -1,0 +1,287 @@
+---
+title: ProgressButton-系统预置UI组件库-ArkTS组件-ArkUI（方舟UI框架）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-progressbutton
+generated: '2025-10-18 07:03:25'
+---
+
+文本下载按钮，可显示具体下载进度。
+
+说明
+
+该组件从API version 10开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+
+## 导入模块
+
+支持设备PhonePC/2in1TabletTVWearable
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```javascript
+1. import { ProgressButton }
+from '@kit.ArkUI';
+```
+
+## 属性
+
+支持设备PhonePC/2in1TabletTVWearable
+
+不支持[通用属性](ts-component-general-attributes.md)。
+
+## ProgressButton
+
+支持设备PhonePC/2in1TabletTVWearable
+
+ProgressButton({progress: number, content: ResourceStr, progressButtonWidth?: Length, clickCallback: () => void, enable:
+
+boolean, colorOptions?: ProgressButtonColorOptions, progressButtonRadius?: LengthMetrics})
+
+**装饰器类型：**@Component
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**设备行为差异：** 该接口在Wearable设备上使用时，应用程序运行异常， 异常信息中提示接口未定义，在其他设备中可正常调用。
+
+| 名称 | 类型 | 必填 | 装饰器类型 | 说明 |
+| --- | --- | --- | --- | --- |
+| progress | number | 是 | @Prop | 下载按钮的当前进度值。  取值范围：[0,100]。设置小于0的数值时置为0，设置大于100的数值置为100。  默认值：0  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| content | [ResourceStr](ts-types.md#resourcestr) | 是 | @Prop | 下载按钮的文本。  默认值：空字符串。  **说明**：最长显示组件宽度，超出部分用省略号代替。从API version 20开始，支持Resource类型。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| progressButtonWidth | [Length](ts-types.md#length) | 否 | - | 下载按钮的宽度，单位vp。  取值范围：大于等于44vp。  默认值：44vp。当取值为非Resource类型且小于默认值或取值为非法值时，识别值为默认值。当取值为Resource类型且小于默认值时识别为默认值，为非法值时下载按钮的宽度显示为容器宽度的100%。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| clickCallback | () => void | 是 | - | 下载按钮的点击回调。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| enable | boolean | 是 | @Prop | 下载按钮是否可以点击。  enable为true时，表示可以点击。  enable为false时，表示不可点击。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| colorOptions18+ | [ProgressButtonColorOptions](ohos-arkui-advanced-progressbutton.md#progressbuttoncoloroptions18) | 否 | @Prop | 下载按钮颜色。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| progressButtonRadius18+ | [LengthMetrics](js-apis-arkui-graphics.md#lengthmetrics12) | 否 | @Prop | 下载按钮的圆角（不支持百分比设置）。  取值范围：[0, height/2]  默认值：height/2  设置值小于0时按照0处理，设置其他非法数值时，按照默认值处理。当直接入参为undefined时，按照默认值处理，入参为LengthMetrics.vp时，建议传入具体数值，传入null/undefined会导致显示异常。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+
+## ProgressButtonColorOptions18+
+
+支持设备PhonePC/2in1TabletTVWearable
+
+下载按钮颜色选项
+
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**设备行为差异：** 该接口在Wearable设备上使用时，应用程序运行异常， 异常信息中提示接口未定义，在其他设备中可正常调用。
+
+| 名称 | 类型 | 只读 | 可选 | 说明 |
+| --- | --- | --- | --- | --- |
+| progressColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 进度条颜色。  默认值：#330A59F7 |
+| borderColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 按钮描边颜色。  默认值：#330A59F7 |
+| textColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 按钮文本颜色。  默认值：系统默认值（#CE000000） |
+| backgroundColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 按钮背景色。  默认值：$r('sys.color.ohos_id_color_foreground_contrary') |
+
+## 事件
+
+支持设备PhonePC/2in1TabletTVWearable
+
+不支持[通用事件](ts-component-general-events.md)。
+
+## 示例
+
+支持设备PhonePC/2in1TabletTVWearable
+
+### 示例1（进度条下载按钮）
+
+该示例实现了一个简单的带加载进度的文本下载按钮。
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```typescript
+1. import { ProgressButton } from '@kit.ArkUI';
+
+3. @Entry
+4. @Component
+5. struct Index {
+6. @State progressIndex: number = 0;
+7. @State textState: string = '下载';
+8. @State buttonWidth: number = 200;
+9. @State isRunning: boolean = false;
+10. @State enableState: boolean = true;
+
+12. build() {
+13. Column() {
+14. Scroll() {
+15. Column({ space: 20 }) {
+16. ProgressButton({
+17. progress: this.progressIndex,
+18. progressButtonWidth: this.buttonWidth,
+19. content: this.textState,
+20. enable: this.enableState,
+21. clickCallback: () => {
+22. if (this.textState && !this.isRunning && this.progressIndex < 100) {
+23. this.textState = '继续';
+24. }
+25. this.isRunning = !this.isRunning;
+26. let timer = setInterval(() => {
+27. if (this.isRunning) {
+28. if (this.progressIndex === 100) {
+29. clearInterval(timer);
+30. } else {
+31. this.progressIndex++;
+32. if (this.progressIndex === 100) {
+33. this.textState = '已完成';
+34. this.enableState = false;
+35. }
+36. }
+37. } else {
+38. clearInterval(timer);
+39. }
+40. }, 20)
+41. }
+42. })
+43. }.alignItems(HorizontalAlign.Center).width('100%').margin({ top: 20 })
+44. }
+45. }
+46. }
+47. }
+```
+
+![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20251017163728.06006727502751938894581150287006:50001231000000:2800:C6F7026CD69DE9B6626098D051DE874EF9FF7EFB7ACFF2E031D0742D4EB44761.png)
+
+### 示例2（自定义颜色按钮）
+
+该示例实现了一个简单的自定义颜色的文本下载按钮。
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```typescript
+1. import { ProgressButton } from '@kit.ArkUI';
+
+3. @Entry
+4. @Component
+5. struct Index {
+6. @State progressIndex: number = 0;
+7. @State textState: string = '下载';
+8. @State buttonWidth: number = 200;
+9. @State isRunning: boolean = false;
+10. @State enableState: boolean = true;
+
+12. build() {
+13. Column() {
+14. Scroll() {
+15. Column({ space: 20 }) {
+16. ProgressButton({
+17. //设置下载按钮颜色
+18. colorOptions: {
+19. progressColor: Color.Orange,
+20. borderColor: Color.Black,
+21. textColor: Color.Blue,
+22. backgroundColor: Color.Pink
+23. },
+24. progress: this.progressIndex,
+25. progressButtonWidth: this.buttonWidth,
+26. content: this.textState,
+27. enable: this.enableState,
+28. clickCallback: () => {
+29. if (this.textState && !this.isRunning && this.progressIndex < 100) {
+30. this.textState = '继续';
+31. }
+32. this.isRunning = !this.isRunning;
+33. let timer = setInterval(() => {
+34. if (this.isRunning) {
+35. if (this.progressIndex === 100) {
+36. clearInterval(timer);
+37. } else {
+38. this.progressIndex++;
+39. if (this.progressIndex === 100) {
+40. this.textState = '已完成';
+41. this.enableState = false;
+42. }
+43. }
+44. } else {
+45. clearInterval(timer);
+46. }
+47. }, 20)
+48. }
+49. })
+50. }.alignItems(HorizontalAlign.Center).width('100%').margin({ top: 20 })
+51. }
+52. }
+53. }
+54. }
+```
+
+![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20251017163728.04342794784404368336530097810200:50001231000000:2800:36F57DD027B7FDE76C0AC9067C28C77F73FFAA238B8785B229B1141D6B486D03.png)
+
+### 示例3（自定义圆角按钮）
+
+该示例实现了一个简单的自定义圆角的文本下载按钮。
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```typescript
+1. import { ProgressButton, LengthMetrics } from '@kit.ArkUI';
+
+3. @Entry
+4. @Component
+5. struct Index {
+6. @State progressIndex: number = 0;
+7. @State textState: string = '下载';
+8. @State buttonWidth: number = 200;
+9. @State isRunning: boolean = false;
+10. @State enableState: boolean = true;
+
+12. build() {
+13. Column() {
+14. Scroll() {
+15. Column({ space: 20 }) {
+16. ProgressButton({
+17. progressButtonRadius: LengthMetrics.vp(8), //自定义圆角值为8vp
+18. progress: this.progressIndex,
+19. progressButtonWidth: this.buttonWidth,
+20. content: this.textState,
+21. enable: this.enableState,
+22. clickCallback: () => {
+23. if (this.textState && !this.isRunning && this.progressIndex < 100) {
+24. this.textState = '继续';
+25. }
+26. this.isRunning = !this.isRunning;
+27. let timer = setInterval(() => {
+28. if (this.isRunning) {
+29. if (this.progressIndex === 100) {
+30. clearInterval(timer);
+31. } else {
+32. this.progressIndex++;
+33. if (this.progressIndex === 100) {
+34. this.textState = '已完成';
+35. this.enableState = false;
+36. }
+37. }
+38. } else {
+39. clearInterval(timer);
+40. }
+41. }, 20)
+42. }
+43. })
+44. }.alignItems(HorizontalAlign.Center).width('100%').margin({ top: 20 })
+45. }
+46. }
+47. }
+48. }
+```
+
+![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20251017163728.96534714927810820537979577622095:50001231000000:2800:32BCA6C123F19463ACF31D074F532BC3D47A02664F4EC656F0A7C37D5FC03798.png)

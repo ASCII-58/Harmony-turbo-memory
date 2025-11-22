@@ -1,0 +1,107 @@
+---
+title: xcomponent-基础组件-兼容JS的类Web开发范式（ArkUI.Full）-JS组件-ArkUI（方舟UI框架）-应用框架 - 华为HarmonyOS开发者
+source: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-basic-xcomponent
+generated: '2025-10-18 07:55:47'
+---
+
+说明
+
+该组件从API Version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
+
+用于显示写入了EGL/OpenGLES或媒体数据的组件。
+
+## 权限列表
+
+支持设备PhonePC/2in1TabletTVWearable
+
+无
+
+## 子组件
+
+支持设备PhonePC/2in1TabletTVWearable
+
+不支持。
+
+## 属性
+
+支持设备PhonePC/2in1TabletTVWearable
+
+除支持[通用属性](js-components-common-attributes.md)外，还支持如下属性：
+
+| 名称 | 参数类型 | 必填 | 描述 |
+| --- | --- | --- | --- |
+| id | string | 是 | 组件的唯一标识，支持最大的字符串长度128。 |
+| type | string | 是 | 用于指定xcomponent组件类型，可选值为：  - surface：组件内容单独送显，直接合成到屏幕。  - component：组件内容与其他组件合成后统一送显。 |
+| libraryname | string | 否 | 应用Native层编译输出动态库名称。 |
+
+## 样式
+
+支持设备PhonePC/2in1TabletTVWearable
+
+支持[通用样式](js-components-common-styles.md)。
+
+## 事件
+
+支持设备PhonePC/2in1TabletTVWearable
+
+除支持[通用事件](js-components-common-events.md)外，还支持如下事件：
+
+| 名称 | 功能描述 |
+| --- | --- |
+| onLoad(context?: object) => void | 插件加载完成时回调事件。  context：开发者扩展的xcomponent方法的实例对象，context对象的接口由开发者自定义。 |
+| onDestroy() => void | 插件卸载完成时回调事件。 |
+
+## 方法
+
+支持设备PhonePC/2in1TabletTVWearable
+
+除支持[通用方法](js-components-common-methods.md)外，还支持如下方法：
+
+| 名称 | 参数 | 返回值类型 | 描述 |
+| --- | --- | --- | --- |
+| getXComponentSurfaceId | - | string | 获取xcomponent对应Surface的ID，供@ohos接口使用，比如camera相关接口。 |
+| setXComponentSurfaceSize | {  surfaceWidth: number,  surfaceHeight: number  } | - | 设置xcomponent持有Surface的宽度和高度。 |
+| getXComponentContext | - | object | 获取开发者扩展的xcomponent方法的实例对象。 |
+
+## 示例
+
+支持设备PhonePC/2in1TabletTVWearable
+
+提供surface类型xcomponent，支持相机预览等能力。
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```xml
+1. <!-- xxx.hml -->
+2. <div style="height: 500px; width: 500px; flex-direction: column; justify-content: center; align-items: center;">
+3. <text id = 'camera' class = 'title'>camera_display</text>
+4. <xcomponent id = 'xcomponent' type = 'surface' onload = 'onload' ondestroy = 'ondestroy'></xcomponent>
+5. </div>
+```
+
+收起
+
+自动换行
+
+深色代码主题
+
+复制
+
+```javascript
+1. // xxx.js
+2. import camera from '@ohos.multimedia.camera';
+3. export default {
+4. onload() {
+5. var surfaceId = this.$element('xcomponent').getXComponentSurfaceId();
+6. camera.createPreviewOutput(surfaceId).then((previewOutput) => {
+7. console.log('Promise returned with the PreviewOutput instance');
+8. })
+9. }
+10. }
+```
